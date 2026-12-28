@@ -27,7 +27,7 @@ section,footer{padding:clamp(76px,10vw,140px) var(--g)}.in{position:relative;z-i
 #kopf nav{display:none;position:absolute;inset:64px 0 auto;background:#0b0918;flex-direction:column;gap:0;padding:8px var(--g) 18px;border-bottom:1px solid var(--line)}#kopf nav.auf{display:flex}#kopf nav a{font-size:20px;line-height:52px}#sprache{align-self:flex-start;min-height:44px;margin-top:10px}}
 </style>
 <header id="kopf"><a href="#start">Moritz Knapp</a><button id="menu" aria-expanded="false" aria-controls="navi" data-de="Menü">Menu</button>
-<nav id="navi"><a href="#ki" data-de="KI">AI</a><a href="#drachenlicht">Drachenlicht</a><a href="#lebenslauf" data-de="Lebenslauf">CV</a><a href="#memory">Memory</a><a href="#kontakt" data-de="Kontakt">Contact</a><button id="sprache" type="button" lang="de">Deutsch</button></nav></header>
+<nav id="navi"><a href="#drachenlicht">Drachenlicht</a><a href="#lebenslauf" data-de="Lebenslauf">CV</a><a href="#memory">Memory</a><a href="#kontakt" data-de="Kontakt">Contact</a><button id="sprache" type="button" lang="de">Deutsch</button></nav></header>
 
 <main>
 <style>
@@ -49,7 +49,7 @@ section,footer{padding:clamp(76px,10vw,140px) var(--g)}.in{position:relative;z-i
 <div class="in"><i class="bahn" style="right:-2%;top:2%"></i><i class="bahn" style="right:calc(var(--g)*-.72);top:60%"></i>
 <div><h1><span data-de="Kreativer Kopf.">Creative mind.</span><span data-de="Klarer Produktmanager.">Clear product manager.</span><span data-de="Keine Schublade.">No box fits.</span></h1>
 <p data-de="Ich bin Product Manager Energiemanagement bei der Rapp AG in Basel und bringe dort KI in den Arbeitsalltag der Abteilung. Nach Feierabend baue ich Flipper.">I'm a product manager for energy management at Rapp AG in Basel, where I bring AI into my department's everyday work. After hours, I build pinball machines.</p>
-<div class="reihe"><a class="knopf" href="#ki" data-de="Wie ich mit KI arbeite">How I work with AI</a><a class="knopf leise" href="#drachenlicht" data-de="Den Flipper ansehen">See the pinball machine</a></div></div>
+<div class="reihe"><a class="knopf" href="#drachenlicht" data-de="Den Flipper ansehen">See the pinball machine</a></div></div>
 <figure><img src="img/moritz-flipper.jpg" alt="Moritz Knapp next to his Europa-Park pinball machine in a display case, with the Blue Fire coaster loop behind it" data-de-alt="Moritz Knapp neben seinem Europa-Park-Flipper in einer Vitrine, dahinter der Looping der Achterbahn Blue Fire"></figure></div></section>
 
 <style>
@@ -57,28 +57,6 @@ section,footer{padding:clamp(76px,10vw,140px) var(--g)}.in{position:relative;z-i
 </style>
 <section id="zitat"><div class="in"><i class="bahn" style="right:calc(var(--g)*-.72);top:0"></i>
 <blockquote lang="en" data-de="„There is a way out of every box, a solution to every puzzle.“">“There is a way out of every box, a solution to every puzzle.”</blockquote><p class="dim">Jean-Luc Picard</p></div></section>
-
-<style>
-#ki{background:var(--lav);color:var(--tief)}#ki .oben{display:grid;grid-template-columns:1.1fr 1fr;gap:24px clamp(28px,5vw,80px);align-items:end;margin-bottom:clamp(34px,5vw,60px)}#ki h2{font-weight:500}#ki .oben p{font-size:19px;line-height:1.55}
-#stufen{background:var(--tief);color:var(--ink);border-radius:28px;padding:clamp(22px,3.6vw,48px)}
-#stufen .kopf{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between}
-#aufgaben{display:flex;flex-wrap:wrap;gap:8px}#aufgaben button{min-height:44px;padding:0 18px;border-radius:99px;border:1px solid #4a4188;background:none;color:inherit;font:500 15px Inter,system-ui,sans-serif;cursor:pointer}#aufgaben button[aria-pressed=true]{background:var(--ink);color:var(--tief);border-color:var(--ink)}
-#spur{position:relative;display:grid;grid-template-columns:repeat(4,1fr);margin:38px 0 34px}
-#spur::before{content:"";position:absolute;left:12.5%;right:12.5%;top:29px;height:12px;border-block:3px solid #6a5ce8;border-radius:2px}
-#spur button{position:relative;z-index:1;display:grid;justify-items:center;gap:12px;border:0;background:none;color:var(--dim);font:500 clamp(13px,1.5vw,18px)/1.2 Inter,system-ui,sans-serif;cursor:pointer;padding:0}
-#spur svg{width:70px;height:70px}#spur circle{fill:#d5d2e6;stroke:var(--gold);stroke-width:5;transition:fill .3s}#spur path{fill:none;stroke:#211b42;stroke-width:3.4;stroke-linecap:round;stroke-linejoin:round}
-#spur button.an{color:var(--ink)}#spur button.an circle{fill:#fff}#spur button:not(.an) svg{opacity:.62}#spur button[aria-selected=true]{color:var(--gruen);font-weight:700}#spur button[aria-selected=true] circle{fill:var(--gruen)}
-#karte{display:grid;grid-template-columns:1.5fr 1fr;gap:20px clamp(24px,4vw,56px);align-items:center;min-height:168px}#karte blockquote{margin:0;font-size:clamp(21px,2.5vw,30px);line-height:1.32;letter-spacing:-.015em}#karte p{color:var(--dim)}
-.klein{font-size:14px;color:var(--dim)}
-.drei{display:grid;grid-template-columns:repeat(3,1fr);gap:28px clamp(24px,4vw,56px);margin-top:clamp(40px,5vw,64px)}.drei h3{font-weight:700;margin-bottom:8px}
-@media(max-width:760px){#ki .oben,.drei,#karte{grid-template-columns:1fr}#spur svg{width:54px;height:54px}#spur::before{top:21px}#karte{min-height:300px;align-content:start}#spur{margin-inline:-10px}}
-</style>
-<section id="ki"><div class="in"><i class="bahn" style="right:calc(var(--g)*-.72);top:-3%"></i><i class="bahn" style="right:calc(var(--g)*-.72);top:100%"></i>
-<div class="oben"><h2 data-de="KI kann mehr als Texte zusammenfassen">AI can do more than summarize text</h2><p data-de="Als AI-Enabler rolle ich KI in unserer Abteilung aus. Mir geht es dabei um die Haltung: bei jeder Aufgabe zuerst überlegen, was die KI übernimmt und was ich selbst entscheide.">As an AI enabler, I roll out AI in our department. What I care about is the mindset: with every task, first ask what AI can take on and what I decide myself.</p></div>
-<div id="stufen"><div class="kopf"><h3 data-de="Eine Aufgabe, vier Stufen">One task, four levels</h3><div id="aufgaben" aria-label="Choose a task" data-de-aria-label="Aufgabe wählen"></div></div>
-<div id="spur" role="tablist" aria-label="Choose a level" data-de-aria-label="Stufe wählen"></div><div id="karte" role="tabpanel" aria-live="polite"><blockquote></blockquote><p></p></div><p class="klein" style="margin-top:18px" data-de="Die Aufträge an die KI sind Beispiele.">The prompts to the AI are examples.</p></div>
-<div class="drei"><div><h3 data-de="Ausrollen">Roll out</h3><p data-de="Ich bringe die Werkzeuge in die Abteilung und zeige sie an Aufgaben, die dort wirklich anfallen.">I bring the tools into the department and demonstrate them on tasks people actually have.</p></div><div><h3 data-de="Befähigen">Enable</h3><p data-de="Ich begleite Kolleginnen und Kollegen von der ersten Frage bis zum eigenen Arbeitsablauf mit KI.">I support colleagues from their first question to their own AI workflow.</p></div><div><h3 data-de="Selbst bauen">Build it myself</h3><p data-de="Ich entwickle Software mit einem Team aus spezialisierten KI-Agenten, dazu Prototypen und Präsentationen mit Live-Abstimmung.">I develop software with a team of specialized AI agents, plus prototypes and presentations with live polls.</p></div></div>
-</div></section>
 
 <style>
 #drachenlicht{background:var(--bg);padding-bottom:clamp(60px,8vw,110px)}
@@ -212,28 +190,6 @@ const nav = $('#navi'), menu = $('#menu'), klapp = v => { nav.classList.toggle('
 menu.onclick = () => klapp(!nav.classList.contains('auf')); nav.onclick = () => klapp(false);
 const impAuf = () => { if (location.hash === '#impressum') $('#imp').open = true; }; addEventListener('hashchange', impAuf); impAuf();
 
-// ---------- KI: eine Aufgabe, vier Stufen ----------
-const STUFEN = [[['Summarize', 'Zusammen\u00adfassen'], 'M22 26h26M22 35h26M22 44h15'], [['Think along', 'Mitdenken'], 'M20 24h30v20H36l-9 8v-8h-7z'], [['Build', 'Bauen'], 'M46 22a9 9 0 0 0-11 12L22 47l3 3 13-13a9 9 0 0 0 11-11l-6 5-4-4z'], [['Delegate', 'Delegieren'], 'M35 22v11M35 33l-13 12M35 33l13 12M35 33v13M35 17.500v.1M20 49v.1M50 49v.1M35 51v.1']];
-const AUFGABEN_DE = {
-  'Sitzungsprotokoll': [['Fass mir das Protokoll in fünf Sätzen zusammen.', 'Spart ein paar Minuten. Hier hören viele auf.'], ['Was ist beschlossen, was ist offen? Und welche drei Fragen hat niemand gestellt?', 'Die KI wird zum Gegenüber, das nachhakt.'], ['Bau mir eine Vorlage, die aus jedem Protokoll Aufgaben mit Namen und Termin macht.', 'Aus einer Antwort wird ein Werkzeug für das ganze Team.'], ['Geh nach jeder Sitzung die offenen Punkte durch, schreib die Erinnerungen vor und leg sie mir zur Freigabe hin.', 'Die KI erledigt den Ablauf, der Mensch gibt frei.']],
-  'Monatliche Liste': [['Erklär mir, was in dieser Tabelle steht.', 'Ein guter Einstieg, der jeden Monat von vorn beginnt.'], ['Welche Werte sind unplausibel, und woran könnte das liegen?', 'Jetzt prüft die KI mit, und ich bewerte ihre Vermutungen.'], ['Schreib mir ein kleines Programm, das die Liste einliest, prüft und als Bericht ausgibt.', 'Einmal gebaut, jeden Monat genutzt.'], ['Prüf jede neue Liste, sortiere die Auffälligkeiten und zeig mir nur, was ich entscheiden muss.', 'Meine Zeit geht in die Entscheidungen.']],
-  'Produktidee': [['Fass mir diese drei Artikel zum Thema zusammen.', 'Danach weiß ich, was andere denken.'], ['Du bist unser kritischster Kunde. Warum kaufst du das nicht?', 'Die Idee wird härter geprüft, bevor sie Geld kostet.'], ['Bau mir einen klickbaren Prototyp, den ich morgen im Termin zeigen kann.', 'Alle reden über dasselbe, weil es alle sehen.'], ['Einer plant, einer baut, einer testet, einer prüft. Zeig mir das Ergebnis, wenn alle vier zufrieden sind.', 'Ein Team aus KI-Agenten, und ich behalte die Verantwortung.']]
-};
-const AUFGABEN_EN = {
-  'Meeting minutes': [['Summarize these minutes in five sentences.', 'Saves a few minutes. Many people stop here.'], ['What has been decided, what is still open? And which three questions did nobody ask?', 'AI becomes a sparring partner that pushes back.'], ['Build me a template that turns any set of minutes into tasks with owners and due dates.', 'One answer becomes a tool for the whole team.'], ['After every meeting, go through the open items, draft the reminders and put them in front of me for approval.', 'AI runs the process, a person approves.']],
-  'Monthly list': [['Explain what is in this spreadsheet.', 'A good start that begins from scratch every month.'], ['Which values look implausible, and what could be behind them?', 'Now AI checks alongside me, and I judge its guesses.'], ['Write me a small program that reads the list, checks it and outputs a report.', 'Built once, used every month.'], ['Check every new list, sort the anomalies and show me only what I need to decide.', 'My time goes into the decisions.']],
-  'Product idea': [['Summarize these three articles on the topic.', 'Then I know what others think.'], ["You are our most critical customer. Why won't you buy this?", 'The idea gets a tougher test before it costs money.'], ['Build me a clickable prototype I can show in tomorrow’s meeting.', 'Everyone talks about the same thing, because everyone can see it.'], ['One plans, one builds, one tests, one reviews. Show me the result when all four are satisfied.', 'A team of AI agents, and I stay responsible.']]
-};
-const aufg = () => L(AUFGABEN_EN, AUFGABEN_DE);
-let auf = 0, stufe = 1;
-$('#spur').innerHTML = STUFEN.map(([n, d]) => `<button role="tab" aria-controls="karte"><svg viewBox="0 0 70 70" aria-hidden="true"><circle cx="35" cy="35" r="31"/><path d="${d}"/></svg><span></span></button>`).join('');
-const zeig = () => { $('#aufgaben').innerHTML = Object.keys(aufg()).map((a, i) => `<button aria-pressed="${i === auf}">${a}</button>`).join(''); $$('#spur button span').forEach((e, i) => e.textContent = L(...STUFEN[i][0])); $$('#spur button').forEach((b, i) => { b.classList.toggle('an', i <= stufe); b.setAttribute('aria-selected', i === stufe); b.tabIndex = i === stufe ? 0 : -1; });
-  const [q, t] = Object.values(aufg())[auf][stufe]; $('#karte blockquote').textContent = L(`“${q}”`, `„${q}“`); $('#karte p').textContent = t; };
-$('#aufgaben').onclick = e => { const b = e.target.closest('button'); if (b) { auf = $$('#aufgaben button').indexOf(b); zeig(); $$('#aufgaben button')[auf].focus(); } };
-$('#spur').onclick = e => { const i = $$('#spur button').indexOf(e.target.closest('button')); if (i >= 0) { stufe = i; zeig(); } };
-$('#spur').onkeydown = e => { const d = { ArrowRight:1, ArrowLeft:-1 }[e.key]; if (d) { stufe = (stufe+d+4)%4; zeig(); $$('#spur button')[stufe].focus(); } };
-zeig();
-
 // ---------- Drachenlicht: Film und Simulation ----------
 const film = $('#film'), video = $('#video'), knopf = $('#spielen'); let rahmen = null;
 const filmSicht = new IntersectionObserver(([e]) => { if (rahmen) return; if (e.isIntersecting && !ruhig) video.play().catch(() => { video.controls = true; }); else video.pause(); }, { rootMargin:'200px' }); filmSicht.observe(film);
@@ -295,14 +251,14 @@ function sprache() {
   for (const [e, en, de] of TEXTE) e.innerHTML = L(en, de);
   for (const [e, a, en, de] of ATTRIBUTE) e.setAttribute(a, L(en, de));
   const b = $('#sprache'); b.textContent = L('Deutsch', 'English'); b.lang = L('de', 'en');
-  zeig(); knopfText(); text(fund); stand(); [...feld.children].forEach(k => decke(k, !!k.firstChild)); sag(...letzte);
+  knopfText(); text(fund); stand(); [...feld.children].forEach(k => decke(k, !!k.firstChild)); sag(...letzte);
   if (rahmen) { rahmen.title = L('Play Drachenlicht', 'Drachenlicht spielen'); rahmen.src = 'flipper/index.html?lang='+sp; }
 }
 $('#sprache').onclick = () => { sp = L('de', 'en'); try { localStorage.setItem('sprache', sp); } catch {} sprache(); };
 sprache();
 
 // ---------- Die Kugelbahn: verbindet die Marken .bahn und die Lampen im Lebenslauf ----------
-const FARBE = { start:'#7a4bff', zitat:'#a33be0', ki:'#2f1fa8', drachenlicht:'#8143fc', europapark:'#6f8bff', lebenslauf:'#c03bd0', begeisterung:'#8143fc', memory:'#c03bd0', kontakt:'#2f1fa8' };
+const FARBE = { start:'#7a4bff', zitat:'#a33be0', drachenlicht:'#8143fc', europapark:'#6f8bff', lebenslauf:'#c03bd0', begeisterung:'#8143fc', memory:'#c03bd0', kontakt:'#2f1fa8' };
 const rail = $('#rail'), hell = $('#hell'), kugel = $('#kugel'); let P = [], H = 0, ky = 0;
 function baue() {
   const oy = document.body.getBoundingClientRect().top; H = document.querySelector('main').getBoundingClientRect().bottom-oy; const w = document.documentElement.clientWidth;
